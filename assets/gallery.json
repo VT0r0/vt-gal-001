@@ -1,0 +1,684 @@
+{
+  "autoplayMs": 5000,
+  "categories": [
+    {
+      "id": "boat",
+      "title": {
+        "en": "Boat Maintenance",
+        "pt-PT": "Manutenção de Embarcações"
+      },
+      "description": {
+        "en": "Hull preparation, painting, plumbing and ongoing restoration.",
+        "pt-PT": "Preparação de cascos, pintura, canalização e trabalhos de restauro."
+      },
+      "cover": "barcos/boat-01.png",
+      "images": [
+        {
+          "file": "barcos/boat-01.png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "barcos/boat-02.png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "barcos/boat-03.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "barcos/boat-04.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "barcos/boat-05.png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "barcos/boat-06.png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "barcos/boat-07.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "barcos/boat-08.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "barcos/boat-09.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "barcos/boat-10.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "barcos/boat-11.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "barcos/boat-12.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "barcos/boat-13.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "barcos/boat-14.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "barcos/boat-15.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "barcos/boat-16.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "barcos/boat-17.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "barcos/boat-18.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "barcos/boat-19.jpeg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "barcos/boat-20.jpeg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "barcos/boat-21.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "barcos/boat-22.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "barcos/boat-23.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "outboard",
+      "title": {
+        "en": "Outboard Motor Maintenance & Repairs",
+        "pt-PT": "Manutenção e Reparação de Motores Fora de Borda"
+      },
+      "description": {
+        "en": "Mechanical maintenance, troubleshooting and repairs.",
+        "pt-PT": "Manutenção mecânica, diagnóstico e reparação de avarias."
+      },
+      "cover": "fora-de-board/outboard-01.jpg",
+      "images": [
+        {
+          "file": "fora-de-board/outboard-01.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "fora-de-board/outboard-02.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "fora-de-board/outboard-03.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "fora-de-board/outboard-04.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "fora-de-board/outboard-05.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "fora-de-board/outboard-06.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "fora-de-board/outboard-07.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "fora-de-board/outboard-08.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "fora-de-board/outboard-09.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "fora-de-board/outboard-10.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "fora-de-board/outboard-11.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "fora-de-board/outboard-12.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "fora-de-board/outboard-13.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "fora-de-board/outboard-14.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "fora-de-board/outboard-15.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "fora-de-board/outboard-16.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "fora-de-board/outboard-17.jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "3d",
+      "title": {
+        "en": "3D Designs",
+        "pt-PT": "Desenho e Modelação 3D"
+      },
+      "description": {
+        "en": "Custom components designed for 3D printing and CNC cutting.",
+        "pt-PT": "Componentes personalizados para impressão 3D e corte CNC."
+      },
+      "cover": "3d/3d-02.png",
+      "images": [
+        {
+          "file": "3d/3d-02.png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "3d/3d-03.png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "3d/3d-01.png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "3d/3d-04.png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "3d/3d-05.png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "3d/3d-06.png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "3d/3d-07.png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "3d/3d-08.png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "3d/3d-09.png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "3d/3d-10.png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": {
+        "en": "Tool Fabrication",
+        "pt-PT": "Fabrico de Ferramentas"
+      },
+      "description": {
+        "en": "Custom tools and practical workshop solutions.",
+        "pt-PT": "Ferramentas personalizadas e soluções práticas de oficina."
+      },
+      "cover": "fabricacao/tools-04.png",
+      "images": [
+        {
+          "file": "fabricacao/tools-01.png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "fabricacao/tools-02.png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "fabricacao/tools-03.png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "fabricacao/tools-04.png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "fabricacao/tools-05.png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "micro",
+      "title": {
+        "en": "Microcontroller Projects",
+        "pt-PT": "Projetos com Microcontroladores"
+      },
+      "description": {
+        "en": "Raspberry Pi, Arduino, ESP32 and electronic prototypes.",
+        "pt-PT": "Raspberry Pi, Arduino, ESP32 e protótipos eletrónicos."
+      },
+      "cover": "micro/micro-(01).png",
+      "images": [
+        {
+          "file": "micro/micro-(010).png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "micro/micro-(001).png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },        {
+          "file": "micro/micro-(002).png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "micro/micro-(02).jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "micro/micro-(03).jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "micro/micro-(03).jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "micro/micro-(04).jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "micro/micro-(05).jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "micro/micro-(06).jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "micro/micro-(07).jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "micro/micro-(08).jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "micro/micro-(09).jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "micro/micro-(010).png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "carpentry",
+      "title": {
+        "en": "Carpentry & Shopfitting",
+        "pt-PT": "Carpintaria e Montagem de Espaços Comerciais"
+      },
+      "description": {
+        "en": "Custom carpentry, fitted interiors and practical shopfitting work.",
+        "pt-PT": "Carpintaria personalizada, interiores por medida e trabalhos de montagem comercial."
+      },
+      "cover": "carpintaria/carpintaria-(0001).png",
+      "images": [
+        {
+          "file": "carpintaria/carpintaria-(0001).png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "carpintaria/carpintaria-(0002).png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "carpintaria/carpintaria-(0003).png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "carpintaria/carpintaria-des-01.png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "carpintaria/carpintaria-des-02.png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "carpintaria/carpintaria-des-03.png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "carpintaria/carpintaria-des-04.png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "carpintaria/carpintaria-(001).png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "carpintaria/carpintaria-(01).jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "carpintaria/carpintaria-(02).jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "carpintaria/carpintaria-(03).jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "carpintaria/carpintaria-(04).jpg",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "solar",
+      "title": {
+        "en": "Solar Installations",
+        "pt-PT": "Instalações Solares"
+      },
+      "description": {
+        "en": "Photovoltaic system design, installation and maintenance.",
+        "pt-PT": "Projetos, instalação e manutenção de sistemas fotovoltaicos."
+      },
+      "cover": "solar/solar-001.png",
+      "images": [
+        {
+          "file": "solar/solar-001.png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "solar/solar-02.png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        },
+        {
+          "file": "solar/solar-03.png",
+          "description": {
+            "en": "",
+            "pt-PT": ""
+          }
+        }
+      ]
+    }
+  ]
+}
+
